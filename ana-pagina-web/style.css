@@ -1,0 +1,146 @@
+:root {
+  --green-dark: #1b5e20;
+  --green-medium: #2e7d32;
+  --green-light: #e8f5e9;
+  --green-soft: #f3fff4;
+  --text: #1f3d1f;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--text);
+  background: linear-gradient(135deg, var(--green-soft), #dff7e0);
+  line-height: 1.6;
+}
+
+.hero {
+  background: linear-gradient(90deg, var(--green-dark), var(--green-medium));
+  color: var(--white);
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  margin: 0 0 10px;
+  font-size: 2.2rem;
+}
+
+.hero p {
+  margin: 0 auto;
+  max-width: 700px;
+  font-size: 1.05rem;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 20px 40px;
+}
+
+.card {
+  background: var(--white);
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  margin-bottom: 20px;
+}
+
+.intro {
+  border-left: 6px solid var(--green-medium);
+}
+
+.post {
+  border: 2px solid #c8e6c9;
+}
+
+.post a {
+  color: var(--green-medium);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.post a:hover {
+  text-decoration: underline;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: var(--green-medium);
+  color: var(--white);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background: var(--green-dark);
+}
+
+.gallery-section {
+  margin-top: 24px;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.stadium-card {
+  padding: 0;
+  overflow: hidden;
+}
+
+.stadium-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+.stadium-card {
+  background: #e4f5d9;
+  border: 1px solid #b9d8a8;
+}
+
+.stadium-card h3 {
+  margin: 0;
+  padding: 14px 16px 6px;
+  color: var(--green-dark);
+}
+
+.stadium-card p {
+  margin: 0;
+  padding: 0 16px 16px;
+  color: #4b6b4b;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: var(--green-dark);
+  background: rgba(255,255,255,0.7);
+}
+
+@media (max-width: 700px) {
+  .gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 1.8rem;
+  }
+}
